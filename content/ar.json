@@ -2,7 +2,7 @@
   "documents": [
     {
       "id": "english",
-      "title": "Khaled Al-Muzaffar — English CV",
+      "title": "Khalid Al-Muzaffar — English CV",
       "file": "english.pdf",
       "visible": true
     },
@@ -14,7 +14,7 @@
     },
     {
       "id": "full-english",
-      "title": "Khaled Al-Muzaffar — Full English CV",
+      "title": "Khalid Al-Muzaffar — Full English CV",
       "file": "full-english.pdf",
       "visible": true
     },
@@ -112,14 +112,15 @@
       "value": 126,
       "label": "تقريرًا للمراكز في الإعداد والمتابعة",
       "status": "approved",
-      "prefix": "نحو "
+      "suffix": "+"
     },
     {
       "id": "trained",
       "visible": true,
-      "value": 104,
+      "value": 258,
       "label": "موظفين ساهم في تدريبهم على أساسيات الحاسب",
-      "status": "approved"
+      "status": "approved",
+      "suffix": "+"
     },
     {
       "id": "volunteer",
@@ -216,7 +217,7 @@
       "title": "تطوير القدرات المهنية",
       "challenge": "توسيع فرص التعلم الملائمة للاحتياج.",
       "role": "مساهمة في تخطيط التدريب والشراكات.",
-      "actions": "المساهمة في توسيع التدريب من نحو خمس دورات سنوية إلى فرص ممتدة طوال العام، وفي برنامج أساسيات الحاسب لـ 104 موظفين.",
+      "actions": "المساهمة في توسيع التدريب من نحو خمس دورات سنوية إلى فرص ممتدة طوال العام، وفي برنامج أساسيات الحاسب لـ 258 موظفًا.",
       "value": "وصول أوسع إلى المهارات المهنية والرقمية."
     }
   ],
