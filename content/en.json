@@ -2,7 +2,7 @@
   "documents": [
     {
       "id": "english",
-      "title": "Khaled Al-Muzaffar — English CV",
+      "title": "Khalid Al-Muzaffar — English CV",
       "file": "english.pdf",
       "visible": true
     },
@@ -14,7 +14,7 @@
     },
     {
       "id": "full-english",
-      "title": "Khaled Al-Muzaffar — Full English CV",
+      "title": "Khalid Al-Muzaffar — Full English CV",
       "file": "full-english.pdf",
       "visible": true
     },
@@ -29,7 +29,7 @@
     "favicon": "/Khaled-Almuthaffar_Portfolio/images/midnight-platinum-logo.png"
   },
   "site": {
-    "name": "Khaled Almuthaffar",
+    "name": "Khalid Almuthaffar",
     "eyebrow": "Leadership. With Impact.",
     "tagline": "Building Better Systems. Enabling Better Performance.",
     "intro": "20 years of professional experience in institutional excellence, performance management, operational development, and digital transformation.",
@@ -112,14 +112,15 @@
       "value": 126,
       "label": "reports for centres prepared and monitored",
       "status": "approved",
-      "prefix": "~"
+      "suffix": "+"
     },
     {
       "id": "trained",
       "visible": true,
-      "value": 104,
+      "value": 258,
       "label": "employees in a computer fundamentals programme he contributed to",
-      "status": "approved"
+      "status": "approved",
+      "suffix": "+"
     },
     {
       "id": "volunteer",
@@ -216,7 +217,7 @@
       "title": "Professional capability development",
       "challenge": "Expand access to relevant learning opportunities.",
       "role": "Contributed to training planning and partnerships.",
-      "actions": "Helped extend training from approximately five annual courses to year-round opportunities and contributed to a computer fundamentals programme for 104 employees.",
+      "actions": "Helped extend training from approximately five annual courses to year-round opportunities and contributed to a computer fundamentals programme for 258 employees.",
       "value": "Broader access to professional and digital skills."
     }
   ],
